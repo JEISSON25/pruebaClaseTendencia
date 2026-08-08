@@ -1,4 +1,1 @@
 # pruebaClaseTendenciadada
-
-
-#jhonatancolaborandoPruebaClaseTendenciadada
